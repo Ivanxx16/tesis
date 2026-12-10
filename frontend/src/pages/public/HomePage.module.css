@@ -2,72 +2,166 @@
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
-  padding: 2rem;
+  padding: 2.25rem;
   box-shadow: var(--shadow-sm);
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.heroHeader {
+  margin-bottom: 0.9rem;
 }
 
 .title {
-  margin: 0 0 0.75rem 0;
-  font-size: clamp(1.5rem, 2.5vw, 2rem);
-  line-height: 1.25;
+  margin: 0 0 0.85rem 0;
+  font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+  color: var(--color-text);
+  max-width: 34ch;
 }
 
 .subtitle {
-  margin: 0;
-  color: var(--color-text-muted);
-  max-width: 72ch;
+  margin: 0 0 1.5rem 0;
+  color: var(--color-text-secondary);
+  font-size: 1.05rem;
+  max-width: 70ch;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.25rem;
-  margin-bottom: 1.5rem;
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
 }
 
-.card {
+.actionLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.78rem 1.35rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.975rem;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.actionLink:hover {
+  text-decoration: none;
+}
+
+.actionPrimary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.actionPrimary:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.actionSecondary {
   background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  padding: 1.5rem;
-  box-shadow: var(--shadow-sm);
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.actionSecondary:hover {
+  background-color: var(--color-primary-soft);
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.sectionTitle {
+  font-size: 1.35rem;
+  margin: 0;
+}
+
+.gridTwo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+
+.stepsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.stepNumber {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
 }
 
 .cardTitle {
-  margin: 0 0 0.75rem 0;
-  font-size: 1.125rem;
+  font-size: 1.08rem;
+  margin: 0 0 0.55rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mutedText {
+  color: var(--color-text-secondary);
+  margin: 0;
+  font-size: 0.95rem;
 }
 
 .list {
   margin: 0;
-  padding-left: 1.25rem;
-  color: var(--color-text-muted);
+  padding-left: 1.2rem;
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
 }
 
 .list li + li {
-  margin-top: 0.4rem;
+  margin-top: 0.45rem;
 }
 
-.statusBar {
-  background-color: var(--color-surface-muted);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  padding: 0.9rem 1.25rem;
-  font-size: 0.9rem;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+.emergencyCard {
+  border-left: 4px solid var(--color-warning-text);
+}
+
+.emergencyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1rem;
-  flex-wrap: wrap;
+  margin-top: 1rem;
 }
 
-.statusOk {
-  color: var(--color-success);
-  font-weight: 600;
+.routeBox {
+  background-color: var(--color-surface-subtle);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
 }
 
-.statusWarn {
-  color: var(--color-warning);
+.routeTitle {
   font-weight: 600;
+  font-size: 0.95rem;
+  margin: 0 0 0.35rem 0;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 1.5rem;
+  }
 }
