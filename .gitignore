@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Builds
+dist/
+build/
+*.tsbuildinfo
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Almacenamiento privado de evidencias
+storage/evidences/*
+!storage/evidences/.gitkeep
+
+# Logs y temporales
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Pruebas y cobertura
+coverage/
+playwright-report/
+test-results/
