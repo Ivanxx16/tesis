@@ -9,6 +9,11 @@ const envSchema = z.object({
   FRONTEND_ORIGIN: z.string().url().default('http://localhost:5173'),
   DATABASE_URL: z.string().min(1, 'DATABASE_URL es obligatorio'),
   EVIDENCE_STORAGE_PATH: z.string().min(1).default('../storage/evidences'),
+  SESSION_COOKIE_NAME: z.string().min(1).default('tesis_sid'),
+  CSRF_COOKIE_NAME: z.string().min(1).default('tesis_csrf'),
+  SESSION_TTL_HOURS: z.coerce.number().int().positive().default(8),
+  SESSION_IDLE_MINUTES: z.coerce.number().int().positive().default(45),
+  MAX_EVIDENCE_SIZE_BYTES: z.coerce.number().int().positive().default(10 * 1024 * 1024),
 });
 
 const parsed = envSchema.safeParse(process.env);
