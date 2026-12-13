@@ -6,7 +6,7 @@
 
 .header {
   background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1.5px solid var(--color-border);
   position: sticky;
   top: 0;
   z-index: 20;
@@ -88,7 +88,7 @@
 
 .footer {
   background-color: var(--color-surface);
-  border-top: 1px solid var(--color-border);
+  border-top: 1.5px solid var(--color-border);
   padding: 1.5rem 1.25rem;
   color: var(--color-text-muted);
   font-size: 0.875rem;
