@@ -3,6 +3,7 @@ import { useState, type ChangeEvent, type FormEvent } from 'react';
 import { Alert } from '../../components/common/Alert';
 import { Badge } from '../../components/common/Badge';
 import { Button } from '../../components/common/Button';
+import { DateTimeSelector } from '../../components/forms/DateTimeSelector';
 import { FormField } from '../../components/forms/FormField';
 import fieldStyles from '../../components/forms/FormField.module.css';
 import { PublicLayout } from '../../components/layout/PublicLayout';
@@ -167,22 +168,9 @@ export function ReportFormPage() {
         <fieldset className={styles.fieldset}>
           <legend className={styles.legend}>3. Tiempo, lugar y frecuencia</legend>
           <div className={styles.sectionBody}>
-            <div className={styles.rowTwo}>
-              <FormField
-                id="approximateDate"
-                label="Fecha aproximada"
-                helpText="Si no recuerdas el día exacto, indica mes o referencia aproximada."
-              >
-                <input
-                  id="approximateDate"
-                  type="text"
-                  className={fieldStyles.input}
-                  value={approximateDate}
-                  onChange={(e) => setApproximateDate(e.target.value)}
-                  placeholder="Ej. Primera semana de noviembre"
-                />
-              </FormField>
+            <DateTimeSelector value={approximateDate} onChange={setApproximateDate} />
 
+            <div className={styles.rowTwo}>
               <FormField
                 id="frequency"
                 label="Frecuencia"
@@ -202,22 +190,22 @@ export function ReportFormPage() {
                   ))}
                 </select>
               </FormField>
-            </div>
 
-            <FormField
-              id="location"
-              label="Lugar donde ocurrió"
-              helpText="Espacio físico o entorno digital (ej. patio, aula, pasillo, red social)."
-            >
-              <input
+              <FormField
                 id="location"
-                type="text"
-                className={fieldStyles.input}
-                value={location}
-                onChange={(e) => setLocation(e.target.value)}
-                placeholder="Ej. Bloque B, segundo piso o plataforma de mensajería"
-              />
-            </FormField>
+                label="Lugar donde ocurrió"
+                helpText="Espacio físico o entorno digital (ej. patio, aula, pasillo, red social)."
+              >
+                <input
+                  id="location"
+                  type="text"
+                  className={fieldStyles.input}
+                  value={location}
+                  onChange={(e) => setLocation(e.target.value)}
+                  placeholder="Ej. Bloque B, segundo piso o plataforma de mensajería"
+                />
+              </FormField>
+            </div>
           </div>
         </fieldset>
 
