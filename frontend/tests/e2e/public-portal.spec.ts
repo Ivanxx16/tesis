@@ -20,7 +20,8 @@ test.describe('Portal Público — Navegación, Formularios, Responsividad y Acc
       'Registrar denuncia confidencial',
     );
 
-    await page.getByRole('link', { name: 'Consultar seguimiento' }).click();
+    const nav = page.getByRole('navigation', { name: 'Navegación principal' });
+    await nav.getByRole('link', { name: 'Consultar seguimiento' }).click();
     await expect(page).toHaveURL(/\/seguimiento$/);
     await expect(page.getByRole('heading', { level: 1 })).toContainText(
       'Consultar estado y canal de seguimiento',
@@ -91,7 +92,8 @@ test.describe('Portal Público — Navegación, Formularios, Responsividad y Acc
     await expect(menuBtn).toBeVisible();
     await menuBtn.click();
 
-    await page.getByRole('link', { name: 'Registrar denuncia' }).click();
+    const nav = page.getByRole('navigation', { name: 'Navegación principal' });
+    await nav.getByRole('link', { name: 'Registrar denuncia' }).click();
     await expect(page).toHaveURL(/\/denunciar$/);
   });
 });
