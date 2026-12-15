@@ -27,7 +27,7 @@
   align-items: center;
   gap: 0.7rem;
   font-weight: 700;
-  color: var(--color-text);
+  color: var(--color-primary);
   font-size: clamp(1.15rem, 1.8vw, 1.35rem);
   text-decoration: none;
 }

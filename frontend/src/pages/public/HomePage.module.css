@@ -15,7 +15,7 @@
 .title {
   margin: 0 0 0.85rem 0;
   font-size: clamp(1.6rem, 2.8vw, 2.15rem);
-  color: var(--color-text);
+  color: var(--color-primary);
   max-width: 34ch;
 }
 
