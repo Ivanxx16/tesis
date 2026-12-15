@@ -18,7 +18,7 @@ export function PublicLayout({ children }: PublicLayoutProps) {
       <header className={styles.header}>
         <div className={styles.headerInner}>
           <Link to="/" className={styles.brand}>
-            <ShieldCheck size={22} className={styles.brandIcon} aria-hidden="true" />
+            <ShieldCheck size={26} className={styles.brandIcon} aria-hidden="true" />
             <span>Canal Institucional de Denuncias</span>
           </Link>
 
